@@ -1,0 +1,100 @@
+.admin-container {
+  min-height: 100vh;
+  background-color: white;
+}
+
+.admin-nav {
+  background: white;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.admin-nav h2 {
+  margin: 0;
+  font-size: 20px;
+  color: black;
+}
+
+.admin-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.admin-content h1 {
+  color: black;
+  margin-bottom: 24px;
+}
+
+.devices-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.device-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.device-info {
+  flex: 1;
+}
+
+.device-info h3 {
+  margin: 0 0 8px 0;
+  color: black;
+  font-size: 16px;
+}
+
+.device-email {
+  margin: 4px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.device-id {
+  margin: 4px 0;
+  color: #666;
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.device-date {
+  margin: 4px 0;
+  color: #999;
+  font-size: 12px;
+}
+
+.device-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-success {
+  background-color: #22c55e;
+  color: white;
+}
+
+.btn-success:hover {
+  background-color: #16a34a;
+}
+
+.btn-danger {
+  background-color: #ef4444;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #dc2626;
+}
