@@ -4,7 +4,7 @@ import api from '../services/api';
 
 const checkServerStatus = async () => {
   try {
-    await api.get('/health');
+    await api.get('/api/health');
     return true;
   } catch (error) {
     console.error('Server is down:', error);

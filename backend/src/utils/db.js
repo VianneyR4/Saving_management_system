@@ -30,6 +30,12 @@ if (connectionString) {
   sequelize = new Sequelize(connectionString, {
     logging: NODE_ENV === 'development' ? console.log : false,
     dialect: 'postgres',
+    dialectOptions: {
+      ssl: {
+        require: true,
+        rejectUnauthorized: false, // Required for cloud databases that use SSL by default
+      },
+    },
   });
 }
 

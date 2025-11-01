@@ -24,21 +24,7 @@ async function seedUsers() {
         password: process.env.ADMIN_PASSWORD || '123456',
         deviceId: null,
         role: 'admin',
-      },
-      {
-        name: 'User Client',
-        email: 'client@gmail.com',
-        password: '123456',
-        deviceId: '32c18835',
-        role: 'customer',
-      },
-      {
-        name: 'User Mobile',
-        email: 'mobile@gmail.com',
-        password: '123456',
-        deviceId: '1761872328948',
-        role: 'customer',
-      },
+      }
     ];
 
     for (const userData of users) {
